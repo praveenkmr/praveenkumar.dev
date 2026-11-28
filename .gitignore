@@ -1,0 +1,8 @@
+# build output & tooling
+dist/
+.wrangler/
+node_modules/
+# private / personal
+backup/
+resume/
+.DS_Store

@@ -1,0 +1,16 @@
+{
+  // Deploys the existing "portfolio" Worker. Build first: python3 build.py
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "portfolio",
+  "main": "dist/worker.js",
+  "base_dir": "dist",
+  "compatibility_date": "2026-09-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "praveenkumar.dev", "custom_domain": true },
+    { "pattern": "www.praveenkumar.dev", "custom_domain": true }
+  ],
+  "no_bundle": true,
+  "rules": [{ "type": "ESModule", "globs": ["**/worker.js"] }]
+}
